@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.venv/
+node_modules/
+
+# Investigation run outputs should not be committed by default
+investigation-runs/
+~/investigation-runs/
+
+# Local editor files
+.vscode/
+.idea/
